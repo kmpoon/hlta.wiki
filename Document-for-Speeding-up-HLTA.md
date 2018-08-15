@@ -1,2 +1,2 @@
 All the information about speeding up HLTA is recorded by this report:
-     "[Distributional  and  Simplified  Hierarchical  LatentTree  Analysis  Model](https://www.dropbox.com/s/xxfqic8kavipvyr/speedHLTA.pdf?dl=0)"
+     "[Distributional  and  Simplified  Hierarchical  LatentTree  Analysis  Model](https://www.dropbox.com/s/8yhnh1g9no9rjj4/speedHLTA.pdf?dl=0)"
